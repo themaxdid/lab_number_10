@@ -115,16 +115,8 @@ void Process_Array(std::vector<uint32_t> &vec) {
     
     std::cout << "Array: ";
     for (size_t i = 0; i < vec.size(); ++i) {
-        bool already_printed = false;
-        for (size_t j = 0; j < i; ++j) {
-            if (vec[i] == vec[j]) {
-                already_printed = true;
-                break;
-            }
-        }
-        if (!already_printed) {
-            std::cout << vec[i] << " ";
-        }
+        std::cout << vec[i] << " ";
     }
     std::cout << "\n";
 }
+
