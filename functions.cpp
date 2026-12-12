@@ -3,6 +3,8 @@
 #include <vector>
 #include "functions.hpp"
 
+// --- 3 ЗАДАЧА ---
+
 void Read_Matrix(std::vector<std::vector<int32_t>> &matrix) {
     size_t rows = 0;
     size_t cols = 0;
@@ -13,13 +15,17 @@ void Read_Matrix(std::vector<std::vector<int32_t>> &matrix) {
     std::cout << "Enter number of cols: ";
     std::cin >> cols;
 
-    matrix.assign(rows, std::vector<int32_t>(cols));
+    matrix.clear();
 
     std::cout << "Enter matrix element: " << "\n";
     for (size_t i = 0; i < rows; ++i) {
+        std::vector<int32_t> current_row;
         for (size_t j = 0; j < cols; ++j) {
-            std::cin >> matrix[i][j];
+            int32_t value = 0;
+            std::cin >> value;
+            current_row.push_back(value);
         }
+        matrix.push_back(current_row);
     }
 }
 
@@ -61,16 +67,21 @@ void Sort_Matrix(std::vector<std::vector<int32_t>> &matrix) {
     }
 }
 
+// --- 4 ЗАДАЧА ---
+
 void Read_Vector(std::vector<uint32_t> &vec) {
     size_t n = 0;
     std::cout << "Enter the number of numbers in the array: ";
     std::cin >> n;
-    vec.resize(n);
+    
+    vec.clear();
     if (n == 0) { return; }
 
     std::cout << "Enter array element: ";
     for (size_t i = 0; i < n; ++i) {
-        std::cin >> vec[i];
+        uint32_t value = 0;
+        std::cin >> value;
+        vec.push_back(value);
     }
 }
 
@@ -119,4 +130,3 @@ void Process_Array(std::vector<uint32_t> &vec) {
     }
     std::cout << "\n";
 }
-
