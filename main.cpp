@@ -1,5 +1,6 @@
 #include <iostream>
 #include <vector>
+#include <limits>
 #include "functions.hpp"
 
 /*
@@ -22,6 +23,9 @@ int main() {
     Read_Matrix(matrix);
     Sort_Matrix(matrix);
     Write_Matrix(matrix);
+
+    std::cin.clear();
+    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 
     std::cout << "------ 4 task ------" << "\n";
 
